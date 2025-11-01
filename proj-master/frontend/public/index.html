@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>AI-Driven Python Terminal</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header>
+    <h1>AI-Driven Python Terminal</h1>
+    <div class="status">
+      <span id="cwd">cwd: -</span>
+      <button id="statsBtn">Stats</button>
+      <button id="helpBtn">Help</button>
+      <button id="clearBtn">Clear</button>
+    </div>
+  </header>
+
+  <main>
+    <div id="output" class="output" aria-live="polite"></div>
+
+    <div class="input-row">
+      <span class="prompt" id="prompt"></span>
+      <input id="cmd" type="text" autocomplete="off" placeholder='Type a command or natural language (e.g., "create a folder called test")'/>
+    </div>
+    <div class="hints">
+      <span>↑/↓ history</span>
+      <span>Tab auto-complete</span>
+      <span>Enter to execute</span>
+    </div>
+  </main>
+
+  <footer>
+    <small>Backend: http://localhost:8000 • Frontend: Node/Express</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
